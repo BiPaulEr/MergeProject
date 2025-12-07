@@ -1,3 +1,4 @@
 Contenu principal du rapport.
 
-Section initiale du rapport pour démonstration Git.
+MODIFICATION SUR MASTER :
+Cette version du rapport provient de la branche MASTER.
